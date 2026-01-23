@@ -8,7 +8,7 @@ import { UserProvider } from './Context/UserContext.jsx';
 import { MapProvider } from './Context/MapContext.jsx';
 
 createRoot(document.getElementById('root')).render(
-  <GoogleOAuthProvider clientId="1095880633623-5igvfdifks2r47a3o2ao6ljkj02juonj.apps.googleusercontent.com">
+  <GoogleOAuthProvider clientId="494186128711-lpjbvqa9e464dbc8bqffb2kvbvgjabmg.apps.googleusercontent.com">
 
     <MapProvider>
       <UserProvider>
